@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "CellForge – Battery Pack Calculator",
+  "short_name": "CellForge",
+  "description": "Design battery packs, estimate backup and charging time, visualize cell layouts, and create reports.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e151b",
+  "theme_color": "#101923",
+  "orientation": "any",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
